@@ -10,13 +10,15 @@
 
 <img src="cards/activity.svg" width="100%" alt="GitHub contributions by month, current streak, active days, and busiest day — refreshed daily" />
 
-<a href="https://github.com/Ujjwal5705/razorpay-revenue-recovery"><img src="cards/repo-razorpay-revenue-recovery.svg" width="100%" alt="Revenue Recovery — an AI agent for failed payment recovery. Python, LangChain, LLM agents." /></a>
+<a href="https://github.com/Ujjwal5705/satark-bid"><img src="cards/repo-satark-bid.svg" width="100%" alt="Satark Bid — reads tender packets and flags values it cannot support. Python, vision LLM, evaluation." /></a>
 
-<a href="https://github.com/Ujjwal5705/Borrower-Copilot"><img src="cards/repo-borrower-copilot.svg" width="100%" alt="Borrower Copilot — a conversational guide to loan eligibility, fair rates, and next steps." /></a>
+<a href="https://github.com/Ujjwal5705/nubra-compliance-planner"><img src="cards/repo-nubra-compliance-planner.svg" width="100%" alt="Compliance Planner — cited compliance plans from SEBI and NSE documents. Python, RAG, Docker." /></a>
 
-<a href="https://github.com/Ujjwal5705/goai-virtual-cell-routex"><img src="cards/repo-goai-virtual-cell-routex.svg" width="100%" alt="Virtual Cell — predicting proteome responses with structural embeddings, LightGBM, and PCA." /></a>
+<a href="https://github.com/Ujjwal5705/flowforge-darcy"><img src="cards/repo-flowforge-darcy.svg" width="100%" alt="FlowForge — a Fourier neural operator for Darcy flow with a live demo. PyTorch, FastAPI, React." /></a>
 
-<a href="https://github.com/Ujjwal5705/research-radar"><img src="cards/repo-research-radar.svg" width="100%" alt="Research Radar — discover ML and robotics papers and generate plain-language summaries." /></a>
+<a href="https://github.com/Ujjwal5705/razorpay-revenue-recovery"><img src="cards/repo-razorpay-revenue-recovery.svg" width="100%" alt="Revenue Recovery — an AI agent for failed payment recovery. Python, FastAPI, LLM agents." /></a>
+
+<a href="https://github.com/Ujjwal5705/Multiplayer-Sync"><img src="cards/repo-multiplayer-sync.svg" width="100%" alt="Multiplayer Sync — live cursors over raw WebSockets with a custom protocol. TypeScript, Node.js." /></a>
 
 <a href="https://github.com/Ujjwal5705/RouteX"><img src="cards/repo-routex.svg" width="100%" alt="RouteX — a C intercepting proxy routing TCP connections through Tor without app support." /></a>
 
