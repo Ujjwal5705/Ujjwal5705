@@ -16,7 +16,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=Ujjwal5705&style=flat-square&color=58A6FF&label=Profile%20Views" alt="Profile Views" />
 
-+91 6397643305 · India · Open to Software Engineering roles
+India · Open to Software Engineering roles
 
 </div>
 
@@ -31,7 +31,7 @@ Computer Science undergraduate at **IIIT Bhopal** focused on **backend engineeri
 ### Open Source Contributor — LFX Mentee (Graduated)
 **The Linux Foundation · Magma Core** · *Jan 2026 – May 2026 · Remote*
 
-- Triaged and resolved critical runtime crashes in Magma's Access Gateway by diagnosing a **C++ namespace collision** and correcting linker paths; documented root-cause analysis for the team knowledge base *(PR #15813, PR #15812)*
+- Reported two startup crashes in Magma's Access Gateway: `magmad` failing on a **Python module name mismatch** (`snowflake` vs `snowflake_uuid`) and `pipelined` failing on a missing `bcc` module, with reproduction steps and logs *(issues [#15813](https://github.com/magma/magma/issues/15813), [#15812](https://github.com/magma/magma/issues/15812))*
 - Added **cross-architecture support (x86/ARM)** to the core network stack, validated with senior maintainers to ensure regression coverage across heterogeneous infrastructure
 
 ### Software Engineer Intern
