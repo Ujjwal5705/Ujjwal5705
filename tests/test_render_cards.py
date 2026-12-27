@@ -131,7 +131,7 @@ class ImageTests(unittest.TestCase):
                     self.link = None
         parser = Images()
         parser.feed((ROOT / "README.md").read_text())
-        self.assertEqual(len(parser.images), 11)
+        self.assertEqual(len(parser.images), 12)
         tiles = [(attrs, link) for attrs, link in parser.images if attrs["width"] == "32.5%"]
         self.assertEqual(len(tiles), 3)
         self.assertTrue(all(link for _, link in tiles))

@@ -66,9 +66,9 @@ Source font URLs:
 - <https://sharma-ujjwal.vercel.app/_next/static/media/OxygenMono_Regular-s.p.0dvtrdn1qis4j.ttf>
 
 Edit `data/profile.json` for copy, tile destinations, and featured repositories.
-When adding/removing a card, update its linked `img` in `README.md` too. The five
-featured repositories come from the previous README; RouteX's description was
-checked against its repository metadata. The previous README, including all
+When adding/removing a card, update its linked `img` in `README.md` too. The six
+featured repositories were chosen in December 2026, and each description was checked
+against that repository's README. The previous README, including all
 experience and other projects, is preserved in [profile-details.md](profile-details.md).
 
 ## Data and daily updates
